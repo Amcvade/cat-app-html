@@ -1,0 +1,26 @@
+
+ 
+ 
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;  /* horizontal centering */
+  align-items: center;      /* vertical centering */
+  min-height: 100vh;        /* full viewport height */
+  background-color: #f0f0f0; /* optional: light background */
+}
+
+.container {
+  max-width: 800px;
+  width: 100%;
+  padding: 20px;
+  background-color: white;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+}
+
+
+
+ 
+
